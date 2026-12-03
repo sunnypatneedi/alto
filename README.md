@@ -1,5 +1,7 @@
 # ALTO — Aerial Logistics & Transit Open-standard
 
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 **Version 0.1 — Draft for Public Comment**
 
 ALTO is an open data standard for drones and aerial vehicles. It fills the consumer and operational data layer absent from existing FAA/ICAO safety frameworks — covering routes, vertiports, ETAs, delivery tracking, and cross-operator roaming.
